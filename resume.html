@@ -1,42 +1,213 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <link rel="stylesheet" href="styles.css">
-    <title>Resume</title>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Resume | Rhonda Ozaydin</title>
+  </head>
+  <body>
     <header>
-        <h1>Resume</h1>
+      <h1>Resume</h1>
+      <p>Proof that I know where the closing tag goes.</p>
     </header>
     <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">about</a></li>
-            <li><a href="projects.html">projects</a></li>
-            <li><a href="resume.html">resume</a></li>
-        </ul>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="projects.html">Projects</a></li>
+      </ul>
     </nav>
     <main>
-        <section>
-            <h2>Education</h2>
-        </section>
-        <section>
-            <h2>Experience</h2>
-        </section>
-        <section>
-            <h2>Technical Skills</h2>
-        </section>
-        <section>
-            <h2>Design Concepts</h2>
-        </section>
-        <section>
-            <h2>References</h2>
-        </section>
+      <section class="resume-intro">
+        <h2>Rhonda Ozaydin</h2>
+        <p>
+          Overland Park, Kansas |
+          <a href="mailto:rhonda.l.ozaydin@gmail.com"
+            >rhonda.l.ozaydin@gmail.com</a
+          >
+          |
+          <a
+            href="https://www.linkedin.com/in/rhonda-ozaydin/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </p>
+        <p>
+          U.S. Navy veteran and Graphic Information Technology student
+          specializing in Full-Stack Web Development. Combining analytical,
+          administrative, and leadership experience with clean, accessible,
+          mobile-first web development.
+        </p>
+      </section>
+      <section class="education">
+        <h2>Education &amp; Certifications</h2>
+        <article class="resume-item">
+          <h3>
+            B.S. in Graphic Information Technology (Full-Stack Web Development)
+          </h3>
+          <p class="meta">
+            Arizona State University &mdash; Expected Graduation: May 2028
+          </p>
+
+          <ul>
+            <li>
+              Relevant Coursework: Website Design &amp; Internet/Web
+              Technologies, Semantic HTML5, Responsive CSS Layout, Web
+              Accessibility Standards, and Adobe Creative Cloud (Photoshop,
+              Illustrator, InDesign).
+            </li>
+            <li>
+              Focus Areas: Mobile-first architecture, CSS Grid and Flexbox
+              systems, visual hierarchy, and version control with Git and
+              GitHub.
+            </li>
+          </ul>
+        </article>
+
+        <article class="resume-item">
+          <h3>A.S. in Enterprise Development</h3>
+          <p class="meta">Tulsa Community College &mdash; Graduated: 2021</p>
+          <ul>
+            <li>
+              Relevant Coursework: Business Administration, Organizational
+              Leadership, Communication, and Computer Proficiency.
+            </li>
+            <li>
+              Built a foundation in professional communication, workplace
+              technology, and problem-solving in organizational environments.
+            </li>
+          </ul>
+        </article>
+
+        <article class="resume-item">
+          <h3>Learn JavaScript Certificate</h3>
+          <p class="meta">Codecademy &mdash; 2024</p>
+          <ul>
+            <li>
+              Completed foundational training in JavaScript syntax, variables,
+              conditionals, functions, arrays, loops, and object-oriented
+              concepts.
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="experience">
+        <h2>Experience</h2>
+
+        <article class="resume-item">
+          <h3>Administrative Assistant</h3>
+          <p class="meta">
+            U.S. Army Corps of Engineers, Tulsa District &mdash; Tulsa, Oklahoma
+            | 2010 &ndash; 2016
+          </p>
+          <ul>
+            <li>
+              Maintained accurate records, organized documentation, and prepared
+              reports to support engineering and operational teams.
+            </li>
+            <li>
+              Streamlined office workflows and tracked project schedules with
+              strict attention to accuracy and compliance.
+            </li>
+          </ul>
+        </article>
+
+        <article class="resume-item">
+          <h3>Sales and Awards Manager</h3>
+          <p class="meta">
+            U.S. Field Artillery Association &mdash; Fort Sill, Oklahoma | 2005
+            &ndash; 2010
+          </p>
+          <ul>
+            <li>
+              Managed customer orders, inventory tracking, and custom award
+              fulfillment for military members and organizational events.
+            </li>
+            <li>
+              Coordinated directly with stakeholders to ensure timely,
+              error-free delivery under tight event deadlines.
+            </li>
+          </ul>
+        </article>
+
+        <article class="resume-item">
+          <h3>Personnelman Second Class (PN2)</h3>
+          <p class="meta">United States Navy | 1998 &ndash; 2004</p>
+          <ul>
+            <li>
+              Honors &amp; Awards: Junior Sailor of the Quarter (2000) and
+              2&times; Navy Good Conduct Medal recipient for sustained exemplary
+              service and conduct.
+            </li>
+            <li>
+              Managed personnel records, pay and benefits administration, and
+              database updates with high accuracy and confidentiality.
+            </li>
+            <li>
+              Assisted service members with career counseling, administrative
+              procedures, and regulatory compliance in fast-paced environments.
+            </li>
+            <li>
+              Demonstrated leadership, accountability, and structured
+              problem-solving while mentoring junior personnel.
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="resume-skills">
+        <h2>Technical Skills &amp; Design Concepts</h2>
+        <div class="grid-cards">
+          <article class="card">
+            <h3>Web Development</h3>
+            <ul>
+              <li>HTML5 (Semantic Markup)</li>
+              <li>CSS3 (Flexbox &amp; CSS Grid)</li>
+              <li>JavaScript (Fundamentals)</li>
+              <li>Mobile-First Responsive Design</li>
+              <li>Git &amp; GitHub Pages</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Design &amp; Adobe Creative Cloud</h3>
+            <ul>
+              <li>Adobe Photoshop, Illustrator &amp; InDesign</li>
+              <li>Visual Hierarchy &amp; Typography</li>
+              <li>Color Contrast &amp; WCAG Accessibility</li>
+              <li>User-Centered Page Structure</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Professional Strengths</h3>
+            <ul>
+              <li>Administrative &amp; Record Organization</li>
+              <li>Organizational Leadership</li>
+              <li>Workflow &amp; Process Coordination</li>
+            </ul>
+          </article>
+        </div>
+      </section>
     </main>
     <footer>
-        <p>Built by Rhonda Ozaydin</p>
+      <p>
+        Built by Rhonda Ozaydin |
+        <a href="mailto:rhonda.l.ozaydin@gmail.com">Email Me</a> |
+        <a
+          href="https://www.linkedin.com/in/rhonda-ozaydin/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >LinkedIn</a
+        >
+      </p>
+      <p class="ai-statement">
+        AI Use Statement: ChatGPT was used to help refine and organize written
+        content on the portfolio project. All HTML and CSS were written by
+        Rhonda L. Ozaydin.
+      </p>
     </footer>
-</body>
+  </body>
 </html>
